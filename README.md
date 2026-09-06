@@ -1,68 +1,43 @@
-Hi, i'm Akshaya 👋
-Btech cse student · always building something
+# Hi, I'm Akshaya 👋
 
-I like building things that are actually useful and meaningful — especially projects that solve real problems.
+**B.Tech CSE Student · AI/ML Enthusiast · Always Building Something**
 
----
+I enjoy building **useful, meaningful applications** that solve real-world problems and exploring how AI can make them smarter.
 
-✦ About me
-- 🔭 I’m currently working on improving my development skills through real-world projects  
-- 🌱 I’m currently learning AI, fullstack development, data science and deep learning 
-- 👯 I’m looking to collaborate on useful web apps and innovative ideas  
-- 🤔 I’m looking for help with advanced coding and building scalable projects  
-- 💬 Ask me about html, css, javascript,neural networks and basic programming  
-- 📫 How to reach me: akshayachoudary2007@gmail.com  
-- ⚡ Fun fact: i enjoy building projects that solve real-life problems  
+## ✦ About Me
 
----
+* 🎓 B.Tech Computer Science & Engineering student
+* 🤖 Exploring **AI, Machine Learning & Deep Learning**
+* 🧠 Currently learning **Generative AI, RAG & Agentic AI**
+* 👁️ Exploring **Image Processing & Computer Vision**
+* 🌐 Building projects with **Full-Stack Development**
+* 💡 Interested in turning ideas into practical applications
 
-## ✦ things i'm into
-🤖 AI & machine learning  
-🌐 fullstack development  
-📊 data & problem solving  
-💡 building impactful applications  
+## 🛠️ Tech Stack
 
----
+**Languages:** C · Python · Java · JavaScript · SQL
 
-🛠️ tech stack
-C • Python • Java • JavaScript • React  
-HTML • CSS • SQL • Git  
+**Web:** HTML · CSS · React
 
----
+**AI/ML:** Machine Learning · Deep Learning · Neural Networks · Generative AI · RAG · Agentic AI · Image Processing
 
-🚀 projects
+**Tools:** Git · GitHub · Figma · Canva
 
-🎓 **Class Connect**  
-a platform to improve communication between students and teachers  
+## 🚀 Projects
 
-🧠 **Mind Care (Mental Wellness App)**  
-focused on helping users manage stress and improve mental well-being  
+* 🎓 **Class Connect** — Platform for improving communication between students and teachers
+* 🧠 **Mind Care** — Mental wellness application focused on stress management
 
-♻️ **Waste Management System**  
-helps track and manage waste efficiently  
+## 📚 Currently Exploring
 
-🗑️ **Waste Segregation System**  
-promotes proper waste separation for better recycling and sustainability  
+**AI/ML · Deep Learning · Generative AI · RAG · Agentic AI · Image Processing · Computer Vision · Full-Stack Development**
+
+## 🔗 Connect With Me
+
+📧 **[akshayachoudary2007@gmail.com](mailto:akshayachoudary2007@gmail.com)**
+
+🔗 **LinkedIn:** [akshaya-choudary-69549a293](https://www.linkedin.com/in/akshaya-choudary-69549a293)
 
 ---
 
-## 📈 currently learning
-AI & ML         ▓▓▓▓▓▓▓░░░ 70%  
-Fullstack       ▓▓▓▓▓▓▓▓░░ 80%  
-Data Science    ▓▓▓▓▓░░░░░ 60%  
-Prompt Engg     ▓▓▓▓░░░░░░ 50%  
-
----
-
-📊 github stats
-![Akshaya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Akshaya200722&show_icons=true)
-
----
-
-🔗 connect with me
-📧 akshayachoudary2007@gmail.com  
-🔗 linkedin: www.linkedin.com/in/akshaya-choudary-69549a293 
-
----
-
-✨ Always building something ✦
+✨ **Always learning. Always building.**
